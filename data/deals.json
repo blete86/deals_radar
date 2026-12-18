@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
+  "lastUpdated": "2026-12-18T12:40:00+01:00",
+=======
   "lastUpdated": "2026-12-18T11:36:04+00:00",
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
   "items": [
     {
       "id": "star-wars-outlaws",
@@ -12,12 +16,18 @@
       "regularPrice": 69.99,
       "genre": "Acción / Mundo Abierto",
       "note": "Mínimo de liquidación frente a 30-70 € habituales.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/6/6b/Star_Wars_Outlaws_cover_art.jpg",
       "url": "https://www.carrefour.es/gaming/videojuegos-ps5/F-13ji2Z1pt4/c",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Star+Wars+Outlaws+PS5",
+      "palette": ["#1e293b", "#f59e0b", "#0f172a"]
+=======
       "palette": [
         "#1e293b",
         "#f59e0b",
         "#0f172a"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "nba-2k27",
@@ -31,11 +41,16 @@
       "genre": "Deportes",
       "note": "Más del 50 % de rebaja en lanzamiento reciente (38 € en MediaMarkt).",
       "url": "https://www.elcorteingles.es/videojuegos/ps5/juegos/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=NBA+2K27+PS5",
+      "palette": ["#7f1d1d", "#ef4444", "#111827"]
+=======
       "palette": [
         "#7f1d1d",
         "#ef4444",
         "#111827"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "alan-wake-2-deluxe",
@@ -48,12 +63,18 @@
       "regularPrice": 69.99,
       "genre": "Survival Horror",
       "note": "Incluye expansiones en disco; también con ofertas flash en Amazon.es.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-10-20-EUR/s?rh=n%3A20938003031%2Cp_36%3A831298031",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Alan+Wake+2+PS5",
+      "palette": ["#064e3b", "#10b981", "#020617"]
+=======
       "palette": [
         "#064e3b",
         "#10b981",
         "#020617"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "dead-space-remake",
@@ -66,12 +87,18 @@
       "regularPrice": 29.99,
       "genre": "Terror / Ciencia Ficción",
       "note": "Franja mínima de 10-20 € en Amazon España.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/b/b2/Dead_Space_2023_cover_art.jpg",
       "url": "https://www.amazon.es/juegos-ps5-20-euros/s?k=juegos+ps5+por+menos+de+20+euros",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Dead+Space+PS5",
+      "palette": ["#1e1b4b", "#38bdf8", "#090d16"]
+=======
       "palette": [
         "#1e1b4b",
         "#38bdf8",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "ac-shadows-limited",
@@ -84,12 +111,18 @@
       "regularPrice": 79.99,
       "genre": "Acción / Sigilo",
       "note": "Edición exclusiva Amazon en franja de 25-30 €.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/5/54/Assassin%27s_Creed_Shadows_cover.png",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-25-30-EUR/s?rh=n%3A20938003031%2Cp_36%3A2500-3000",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Assassin%27s+Creed+Shadows+PS5",
+      "palette": ["#450a0a", "#f97316", "#0c0a09"]
+=======
       "palette": [
         "#450a0a",
         "#f97316",
         "#0c0a09"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "re4-gold",
@@ -102,12 +135,18 @@
       "regularPrice": 49.99,
       "genre": "Acción / Terror",
       "note": "Incluye juego base y DLC Separate Ways.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/d/df/Resident_Evil_4_remake_cover_art.jpg",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-25-30-EUR/s?rh=n%3A20938003031%2Cp_36%3A2500-3000",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Resident+Evil+4+Gold+PS5",
+      "palette": ["#1f2937", "#dc2626", "#030712"]
+=======
       "palette": [
         "#1f2937",
         "#dc2626",
         "#030712"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "witcher-3-complete",
@@ -120,12 +159,18 @@
       "regularPrice": 41.9,
       "genre": "RPG",
       "note": "Edición completa con Hearts of Stone y Blood and Wine.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg",
       "url": "https://www.elcorteingles.es/videojuegos/ps5/juegos/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=The+Witcher+3+PS5",
+      "palette": ["#312e81", "#e11d48", "#090d16"]
+=======
       "palette": [
         "#312e81",
         "#e11d48",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "elden-ring",
@@ -138,14 +183,22 @@
       "regularPrice": 59.99,
       "genre": "Action RPG",
       "note": "Uno de los precios más bajos en formato físico en España.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
       "url": "https://www.carrefour.es/gaming/videojuegos-ps5/F-13ji2Z1pt4/c",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Elden+Ring+PS5",
+      "palette": ["#422006", "#eab308", "#090d16"]
+=======
       "palette": [
         "#422006",
         "#eab308",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
+<<<<<<< HEAD
+=======
       "id": "rainbow-six-siege-x",
       "title": "Rainbow Six Siege X Edición Elite",
       "platform": "PS5",
@@ -182,6 +235,7 @@
       ]
     },
     {
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
       "id": "spider-man-2",
       "title": "Marvel's Spider-Man 2",
       "platform": "PS5",
@@ -192,12 +246,18 @@
       "regularPrice": 79.99,
       "genre": "Acción / Aventura",
       "note": "Liquidación de unidades físicas en recopilatorios españoles.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/0/0f/SpiderMan_2_Box_Art.jpg",
       "url": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
+      "palette": ["#7f1d1d", "#2563eb", "#090d16"]
+=======
       "palette": [
         "#7f1d1d",
         "#2563eb",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "tekken-8",
@@ -210,12 +270,18 @@
       "regularPrice": 79.99,
       "genre": "Lucha",
       "note": "Descuento superior al 75 % frente a su PVP.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/b/b4/Tekken_8_cover_art.jpg",
       "url": "https://www.chollometro.com/ofertas/megarecopilatorio-de-mas-de-80-juegos-fisicos-de-ps5-rebajados-spider-man-2-tekken-8-nioh-3-yakuza-y-mas-hasta-87-2112822",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Tekken+8+PS5",
+      "palette": ["#4c1d95", "#f43f5e", "#090d16"]
+=======
       "palette": [
         "#4c1d95",
         "#f43f5e",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "metro-exodus",
@@ -228,12 +294,18 @@
       "regularPrice": 29.99,
       "genre": "FPS / Supervivencia",
       "note": "Mínimo histórico en Ofertas de Fin de Año PS Store.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/a/af/Cover_Art_of_Metro_Exodus.png",
       "url": "https://store.playstation.com/es-es/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Metro+Exodus+PS5",
+      "palette": ["#1e293b", "#fb923c", "#090d16"]
+=======
       "palette": [
         "#1e293b",
         "#fb923c",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "hades",
@@ -246,12 +318,18 @@
       "regularPrice": 24.99,
       "genre": "Roguelike",
       "note": "Incluye versiones de PS4 y PS5 en digital.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/c/cc/Hades_cover_art.jpg",
       "url": "https://store.playstation.com/es-es/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Hades+PS5",
+      "palette": ["#7f1d1d", "#fbbf24", "#090d16"]
+=======
       "palette": [
         "#7f1d1d",
         "#fbbf24",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "plus-tony-hawk-3-4",
@@ -265,11 +343,16 @@
       "genre": "Skate / Arcade",
       "note": "Juego mensual PS Plus Essential diciembre 2026 (hasta 4 enero).",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=PS+Plus+diciembre",
+      "palette": ["#0369a1", "#facc15", "#082f49"]
+=======
       "palette": [
         "#0369a1",
         "#facc15",
         "#082f49"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "plus-db-xenoverse-2",
@@ -282,12 +365,18 @@
       "regularPrice": 29.99,
       "genre": "Lucha / Anime",
       "note": "Juego mensual PS Plus Essential diciembre 2026.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/0/00/Dragon_Ball_Xenoverse_2_box_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Dragon+Ball+Xenoverse+2",
+      "palette": ["#c2410c", "#38bdf8", "#090d16"]
+=======
       "palette": [
         "#c2410c",
         "#38bdf8",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "plus-amnesia-bunker",
@@ -300,12 +389,18 @@
       "regularPrice": 24.99,
       "genre": "Terror / Sigilo",
       "note": "Juego mensual PS Plus Essential diciembre 2026 (retrocompatible en PS5).",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/6/63/Amnesia_The_Bunker_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Amnesia+The+Bunker",
+      "palette": ["#1c1917", "#a8a29e", "#090d16"]
+=======
       "palette": [
         "#1c1917",
         "#a8a29e",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "extra-astro-bot",
@@ -318,12 +413,18 @@
       "regularPrice": 69.99,
       "genre": "Plataformas 3D",
       "note": "Incorporación estrella de diciembre 2026 en PS Plus Extra y Premium.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/a/a9/Astro_Bot_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Astro+Bot+PS5",
+      "palette": ["#1d4ed8", "#38bdf8", "#090d16"]
+=======
       "palette": [
         "#1d4ed8",
         "#38bdf8",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "extra-dynasty-warriors-origins",
@@ -336,12 +437,18 @@
       "regularPrice": 79.99,
       "genre": "Acción / Musou",
       "note": "Disponible sin coste adicional en PS Plus Extra desde diciembre 2026.",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/8/87/Dynasty_Warriors_Origins_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Dynasty+Warriors+Origins",
+      "palette": ["#991b1b", "#f59e0b", "#090d16"]
+=======
       "palette": [
         "#991b1b",
         "#f59e0b",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     },
     {
       "id": "extra-mass-effect-legendary",
@@ -354,7 +461,12 @@
       "regularPrice": 69.99,
       "genre": "RPG / Ciencia Ficción",
       "note": "Trilogía completa remasterizada incluida en PS Plus Extra (jugable en PS5).",
+      "cover": "https://upload.wikimedia.org/wikipedia/en/c/c8/Mass_Effect_Legendary_Edition_cover_art.jpeg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
+<<<<<<< HEAD
+      "chollometroUrl": "https://www.chollometro.com/search?q=Mass+Effect+Legendary+Edition",
+      "palette": ["#1e3a8a", "#ef4444", "#090d16"]
+=======
       "palette": [
         "#1e3a8a",
         "#ef4444",
@@ -414,6 +526,7 @@
         "#f97316",
         "#090d16"
       ]
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
     }
   ]
 }

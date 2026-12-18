@@ -30,5 +30,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
           git add data/deals.json
+<<<<<<< HEAD
+          git diff --staged --quiet || git commit -m "chore: actualizar ofertas diarias y portadas"
+=======
           git diff --staged --quiet || git commit -m "chore: actualizar ofertas diarias"
+>>>>>>> 977ac8e94d89677bed24657147a8030825f1d00b
           git push
