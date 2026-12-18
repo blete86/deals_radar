@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PS Deals Radar España | Chollos PS5 & PS4 + Chollometro</title>
+  <title>PS Deals Radar España | Chollos Físicos PS5 & PS4 + PS Plus</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -20,7 +20,7 @@
         </div>
         <div>
           <h1>PS DEALS <span class="accent">RADAR</span></h1>
-          <p class="subtitle">Chollos diarios PS5 &amp; PS4 España · Chollometro, Idealo &amp; Tiendas</p>
+          <p class="subtitle">Chollos físicos PS5 &amp; PS4 en España + Catálogo PS Plus</p>
         </div>
       </div>
 
@@ -41,18 +41,20 @@
   </header>
 
   <main class="container">
-    <section class="portals-bar" aria-label="Buscadores de chollos en directo">
-      <span class="portals-label">Rastreo rápido:</span>
-      <a href="https://www.chollometro.com/categorias/playstation" target="_blank" rel="noopener noreferrer" class="portal-chip hot">Chollometro PS5/PS4</a>
-      <a href="https://www.idealo.es/cat/4072/juegos-playstation-5.html" target="_blank" rel="noopener noreferrer" class="portal-chip">Idealo Histórico PS5</a>
-      <a href="https://psprices.com/region-es/index" target="_blank" rel="noopener noreferrer" class="portal-chip">PSPrices Store ES</a>
-      <a href="https://es.camelcamelcamel.com/" target="_blank" rel="noopener noreferrer" class="portal-chip">CamelCamelCamel ES</a>
-      <a href="https://www.amazon.es/Juegos-PlayStation-5-Ofertas-d%C3%ADa-Hardware/s?rh=n%3A20938003031%2Cp_n_deal_type%3A26902951031" target="_blank" rel="noopener noreferrer" class="portal-chip">Amazon Flash PS5</a>
+    <section class="portals-bar" aria-label="Tiendas y comparadores">
+      <span class="portals-label">Tiendas rastreadas:</span>
+      <a href="https://www.amazon.es/Juegos-PlayStation-5-Ofertas-d%C3%ADa-Hardware/s?rh=n%3A20938003031%2Cp_n_deal_type%3A26902951031" target="_blank" rel="noopener noreferrer" class="portal-chip">Amazon España</a>
+      <a href="https://www.mediamarkt.es/es/category/juegos-ps5-8533.html" target="_blank" rel="noopener noreferrer" class="portal-chip">MediaMarkt</a>
+      <a href="https://www.carrefour.es/gaming/videojuegos-ps5/F-13ji2Z1pt4/c" target="_blank" rel="noopener noreferrer" class="portal-chip">Carrefour</a>
+      <a href="https://www.elcorteingles.es/videojuegos/ps5/juegos/" target="_blank" rel="noopener noreferrer" class="portal-chip">El Corte Inglés</a>
+      <a href="https://www.pccomponentes.com/juegos-ps5" target="_blank" rel="noopener noreferrer" class="portal-chip">PcComponentes</a>
+      <a href="https://www.compraonline.alcampo.es/" target="_blank" rel="noopener noreferrer" class="portal-chip">Alcampo</a>
+      <a href="https://www.chollometro.com/categorias/playstation" target="_blank" rel="noopener noreferrer" class="portal-chip hot">Chollometro</a>
     </section>
 
     <section class="stats-bar" aria-label="Resumen de ofertas">
       <div class="stat-card">
-        <span class="stat-label">Chollos activos</span>
+        <span class="stat-label">Chollos en tiendas</span>
         <strong class="stat-value" id="statDealsCount">0</strong>
       </div>
       <div class="stat-card">
@@ -64,8 +66,8 @@
         <strong class="stat-value gold" id="statPlusCount">0</strong>
       </div>
       <div class="stat-card">
-        <span class="stat-label">Portadas oficiales</span>
-        <strong class="stat-value">Auto-carga + Fallback HD</strong>
+        <span class="stat-label">Formato</span>
+        <strong class="stat-value">100% Tiendas España + PS Plus</strong>
       </div>
     </section>
 
@@ -79,7 +81,7 @@
 
       <div class="filters">
         <div class="search-box">
-          <input type="search" id="searchInput" placeholder="Buscar juego, tienda o género..." aria-label="Buscar juego" />
+          <input type="search" id="searchInput" placeholder="Buscar juego, tienda (Amazon, MediaMarkt, Alcampo...) o género..." aria-label="Buscar juego" />
         </div>
         <select id="platformFilter" aria-label="Filtrar por plataforma">
           <option value="ALL">PS5 y PS4</option>
@@ -89,12 +91,12 @@
         <select id="storeFilter" aria-label="Filtrar por tienda">
           <option value="ALL">Todas las tiendas</option>
           <option value="Amazon España">Amazon España</option>
+          <option value="MediaMarkt">MediaMarkt</option>
           <option value="Carrefour">Carrefour</option>
           <option value="El Corte Inglés">El Corte Inglés</option>
-          <option value="MediaMarkt">MediaMarkt</option>
           <option value="PcComponentes">PcComponentes</option>
+          <option value="Alcampo">Alcampo</option>
           <option value="Chollometro">Chollometro</option>
-          <option value="PS Store">PS Store</option>
           <option value="PS Plus">PS Plus Incluido</option>
         </select>
         <select id="sortFilter" aria-label="Ordenar por">
@@ -112,7 +114,7 @@
 
   <footer class="footer">
     <div class="container">
-      <p>PS Deals Radar España · Automatizado diariamente con GitHub Actions (.github).</p>
+      <p>PS Deals Radar España · Tiendas físicas españolas &amp; PS Plus · Automatizado con GitHub Actions.</p>
     </div>
   </footer>
 
