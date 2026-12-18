@@ -12,7 +12,7 @@ const toastEl = document.getElementById("toast");
 const refreshBtn = document.getElementById("refreshBtn");
 const lastUpdatedText = document.getElementById("lastUpdatedText");
 
-function createCoverDataUrl(game) {
+function createFallbackCover(game) {
   const [c1, c2, c3] = game.palette || ["#00439c", "#00e5ff", "#070b14"];
   const safeTitle = game.title.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const words = safeTitle.split(" ");
@@ -45,10 +45,10 @@ function createCoverDataUrl(game) {
       <rect width="360" height="480" fill="url(#g)"/>
       <circle cx="290" cy="110" r="110" fill="${c2}" fill-opacity="0.18"/>
       <circle cx="70" cy="390" r="130" fill="${c1}" fill-opacity="0.28"/>
-      <rect x="24" y="62" width="110" height="24" rx="6" fill="rgba(255,255,255,0.14)"/>
-      <text x="34" y="78" fill="#ffffff" font-family="Arial, sans-serif" font-size="11" font-weight="bold">${game.genre.toUpperCase().slice(0, 18)}</text>
-      <text x="24" y="235" fill="#ffffff" font-family="Arial, sans-serif" font-size="25" font-weight="900">${tspans}</text>
-      <text x="24" y="385" fill="rgba(255,255,255,0.72)" font-family="Arial, sans-serif" font-size="13" font-weight="bold">${game.store.toUpperCase()}</text>
+      <rect x="24" y="42" width="140" height="24" rx="6" fill="rgba(255,255,255,0.14)"/>
+      <text x="34" y="58" fill="#ffffff" font-family="Arial, sans-serif" font-size="11" font-weight="bold">${game.genre.toUpperCase().slice(0, 20)}</text>
+      <text x="24" y="215" fill="#ffffff" font-family="Arial, sans-serif" font-size="25" font-weight="900">${tspans}</text>
+      <text x="24" y="385" fill="rgba(255,255,255,0.78)" font-family="Arial, sans-serif" font-size="13" font-weight="bold">${game.store.toUpperCase()}</text>
     </svg>
   `.trim();
 
@@ -78,6 +78,11 @@ function updateStats(items) {
   document.getElementById("statDealsCount").textContent = deals.length;
   document.getElementById("statAvgDiscount").textContent = `-${avg}%`;
   document.getElementById("statPlusCount").textContent = plus.length;
+}
+
+function getChollometroUrl(game) {
+  if (game.chollometroUrl) return game.chollometroUrl;
+  return `https://www.chollometro.com/search?q=${encodeURIComponent(game.title + " ps5")}`;
 }
 
 function render() {
@@ -116,7 +121,9 @@ function render() {
       const isPlus = item.price === 0;
       const stripClass =
         item.platform === "PS5" ? "ps5" : item.platform === "PS4" ? "ps4" : "cross";
-      const coverUrl = item.cover || createCoverDataUrl(item);
+      const fallbackUrl = createFallbackCover(item);
+      const coverUrl = item.cover || fallbackUrl;
+      const cholloLink = getChollometroUrl(item);
 
       return `
         <article class="game-card">
@@ -125,7 +132,7 @@ function render() {
               <span>${item.platform}</span>
               <span>${isPlus ? "PS PLUS" : "OFERTA ES"}</span>
             </div>
-            <img src="${coverUrl}" alt="Carátula de ${item.title}" loading="lazy" />
+            <img src="${coverUrl}" data-fallback="${fallbackUrl}" onerror="this.onerror=null;this.src=this.dataset.fallback;" alt="Carátula de ${item.title}" loading="lazy" />
             <span class="badge-format">${item.format}</span>
             ${
               isPlus
@@ -149,7 +156,10 @@ function render() {
                 }
                 <span class="price-old">${item.regularPrice.toFixed(2).replace(".", ",")} €</span>
               </div>
-              <a class="btn-store" href="${item.url}" target="_blank" rel="noopener noreferrer">Ver oferta</a>
+            </div>
+            <div class="card-actions">
+              <a class="btn-store" href="${item.url}" target="_blank" rel="noopener noreferrer">Ir a tienda</a>
+              <a class="btn-chollo" href="${cholloLink}" target="_blank" rel="noopener noreferrer">Ver en Chollometro</a>
             </div>
           </div>
         </article>
@@ -175,10 +185,10 @@ async function loadDeals(forceRefresh = false) {
     updateStats(state.items);
     render();
     if (forceRefresh) {
-      showToast("Búsqueda actualizada con el último catálogo de ofertas España y PS Plus.");
+      showToast("Búsqueda actualizada con ofertas de tiendas, Chollometro y PS Plus.");
     }
   } catch (err) {
-    showToast("No se pudo recargar data/deals.json. Si abres en local sin servidor, usa Live Server o GitHub Pages.");
+    showToast("Error cargando data/deals.json. Abre la web desde GitHub Pages o un servidor local.");
   } finally {
     setTimeout(() => refreshBtn.classList.remove("loading"), 450);
   }
