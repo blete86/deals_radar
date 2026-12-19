@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T12:55:00+01:00",
+  "lastUpdated": "2026-12-19T08:27:26+00:00",
   "items": [
     {
       "id": "star-wars-outlaws",
@@ -8,13 +8,16 @@
       "category": "deals",
       "format": "Físico",
       "store": "Carrefour",
-      "price": 15.00,
+      "price": 15.0,
       "regularPrice": 69.99,
       "genre": "Acción / Mundo Abierto",
       "note": "Mínimo de liquidación frente a 30-70 € habituales.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/6/6b/Star_Wars_Outlaws_cover_art.jpg",
       "url": "https://www.carrefour.es/gaming/videojuegos-ps5/F-13ji2Z1pt4/c",
-      "palette": ["#1e293b", "#f59e0b", "#0f172a"]
+      "palette": [
+        "#1e293b",
+        "#f59e0b",
+        "#0f172a"
+      ]
     },
     {
       "id": "nba-2k27",
@@ -23,12 +26,16 @@
       "category": "deals",
       "format": "Físico",
       "store": "El Corte Inglés",
-      "price": 35.00,
+      "price": 35.0,
       "regularPrice": 79.99,
       "genre": "Deportes",
       "note": "Más del 50 % de rebaja en lanzamiento reciente (38 € en MediaMarkt).",
       "url": "https://www.elcorteingles.es/videojuegos/ps5/juegos/",
-      "palette": ["#7f1d1d", "#ef4444", "#111827"]
+      "palette": [
+        "#7f1d1d",
+        "#ef4444",
+        "#111827"
+      ]
     },
     {
       "id": "alan-wake-2-deluxe",
@@ -43,7 +50,11 @@
       "note": "Edición Deluxe con expansiones incluidas en franja de 10-20 €.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/e/ed/Alan_Wake_2_box_art.jpg",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-10-20-EUR/s?rh=n%3A20938003031%2Cp_36%3A831298031",
-      "palette": ["#064e3b", "#10b981", "#020617"]
+      "palette": [
+        "#064e3b",
+        "#10b981",
+        "#020617"
+      ]
     },
     {
       "id": "dead-space-remake",
@@ -52,13 +63,17 @@
       "category": "deals",
       "format": "Físico",
       "store": "Amazon España",
-      "price": 14.00,
+      "price": 14.0,
       "regularPrice": 29.99,
       "genre": "Terror / Ciencia Ficción",
       "note": "Franja mínima de 10-20 € en Amazon España.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/b/b2/Dead_Space_2023_cover_art.jpg",
+      "cover": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Dead_Space_logo_%282023%29.svg/500px-Dead_Space_logo_%282023%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
       "url": "https://www.amazon.es/juegos-ps5-20-euros/s?k=juegos+ps5+por+menos+de+20+euros",
-      "palette": ["#1e1b4b", "#38bdf8", "#090d16"]
+      "palette": [
+        "#1e1b4b",
+        "#38bdf8",
+        "#090d16"
+      ]
     },
     {
       "id": "ac-shadows-limited",
@@ -73,7 +88,11 @@
       "note": "Edición exclusiva Amazon en franja de 25-30 €.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/5/54/Assassin%27s_Creed_Shadows_cover.png",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-25-30-EUR/s?rh=n%3A20938003031%2Cp_36%3A2500-3000",
-      "palette": ["#450a0a", "#f97316", "#0c0a09"]
+      "palette": [
+        "#450a0a",
+        "#f97316",
+        "#0c0a09"
+      ]
     },
     {
       "id": "re4-gold",
@@ -88,7 +107,11 @@
       "note": "Incluye juego base y DLC Separate Ways.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/d/df/Resident_Evil_4_remake_cover_art.jpg",
       "url": "https://www.amazon.es/Juegos-PlayStation-5-25-30-EUR/s?rh=n%3A20938003031%2Cp_36%3A2500-3000",
-      "palette": ["#1f2937", "#dc2626", "#030712"]
+      "palette": [
+        "#1f2937",
+        "#dc2626",
+        "#030712"
+      ]
     },
     {
       "id": "rainbow-six-siege-x",
@@ -97,13 +120,17 @@
       "category": "deals",
       "format": "Físico",
       "store": "MediaMarkt",
-      "price": 15.00,
+      "price": 15.0,
       "regularPrice": 39.99,
       "genre": "Shooter Táctico",
       "note": "Edición Elite precintada a precio de liquidación en MediaMarkt.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/4/47/Tom_Clancy%27s_Rainbow_Six_Siege_cover_art.jpg",
       "url": "https://www.mediamarkt.es/es/category/juegos-ps5-8533.html",
-      "palette": ["#0f172a", "#38bdf8", "#020617"]
+      "palette": [
+        "#0f172a",
+        "#38bdf8",
+        "#020617"
+      ]
     },
     {
       "id": "gta-v-ps5",
@@ -112,13 +139,17 @@
       "category": "deals",
       "format": "Físico",
       "store": "MediaMarkt",
-      "price": 20.00,
+      "price": 20.0,
       "regularPrice": 39.99,
       "genre": "Acción / Mundo Abierto",
       "note": "Versión nativa PS5 en oferta en MediaMarkt y Carrefour.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/a/a5/Grand_Theft_Auto_V.png",
       "url": "https://www.mediamarkt.es/es/category/juegos-ps5-8533.html",
-      "palette": ["#14532d", "#4ade80", "#052e16"]
+      "palette": [
+        "#14532d",
+        "#4ade80",
+        "#052e16"
+      ]
     },
     {
       "id": "witcher-3-complete",
@@ -127,13 +158,16 @@
       "category": "deals",
       "format": "Físico",
       "store": "El Corte Inglés",
-      "price": 19.00,
-      "regularPrice": 41.90,
+      "price": 19.0,
+      "regularPrice": 41.9,
       "genre": "RPG",
       "note": "Edición completa con Hearts of Stone y Blood and Wine.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/0/0c/Witcher_3_cover_art.jpg",
       "url": "https://www.elcorteingles.es/videojuegos/ps5/juegos/",
-      "palette": ["#312e81", "#e11d48", "#090d16"]
+      "palette": [
+        "#312e81",
+        "#e11d48",
+        "#090d16"
+      ]
     },
     {
       "id": "elden-ring",
@@ -142,13 +176,17 @@
       "category": "deals",
       "format": "Físico",
       "store": "Carrefour",
-      "price": 25.00,
+      "price": 25.0,
       "regularPrice": 59.99,
       "genre": "Action RPG",
       "note": "Uno de los precios más bajos en formato físico en España.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/b/b9/Elden_Ring_Box_art.jpg",
       "url": "https://www.carrefour.es/gaming/videojuegos-ps5/F-13ji2Z1pt4/c",
-      "palette": ["#422006", "#eab308", "#090d16"]
+      "palette": [
+        "#422006",
+        "#eab308",
+        "#090d16"
+      ]
     },
     {
       "id": "spider-man-2",
@@ -161,9 +199,12 @@
       "regularPrice": 79.99,
       "genre": "Acción / Aventura",
       "note": "Liquidación de unidades físicas precintadas en PcComponentes.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/0/0f/SpiderMan_2_Box_Art.jpg",
       "url": "https://www.pccomponentes.com/juegos-ps5",
-      "palette": ["#7f1d1d", "#2563eb", "#090d16"]
+      "palette": [
+        "#7f1d1d",
+        "#2563eb",
+        "#090d16"
+      ]
     },
     {
       "id": "tekken-8",
@@ -178,7 +219,11 @@
       "note": "Descuento superior al 75 % frente a su PVP.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/b/b4/Tekken_8_cover_art.jpg",
       "url": "https://www.pccomponentes.com/juegos-ps5",
-      "palette": ["#4c1d95", "#f43f5e", "#090d16"]
+      "palette": [
+        "#4c1d95",
+        "#f43f5e",
+        "#090d16"
+      ]
     },
     {
       "id": "gran-turismo-7",
@@ -193,7 +238,11 @@
       "note": "Liquidación física en hipermercados Alcampo y online.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/1/14/Gran_Turismo_7_cover_art.jpg",
       "url": "https://www.compraonline.alcampo.es/",
-      "palette": ["#1e3a8a", "#38bdf8", "#090d16"]
+      "palette": [
+        "#1e3a8a",
+        "#38bdf8",
+        "#090d16"
+      ]
     },
     {
       "id": "plus-tony-hawk-3-4",
@@ -207,7 +256,11 @@
       "genre": "Skate / Arcade",
       "note": "Juego mensual PS Plus Essential diciembre 2026 (hasta 4 enero).",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
-      "palette": ["#0369a1", "#facc15", "#082f49"]
+      "palette": [
+        "#0369a1",
+        "#facc15",
+        "#082f49"
+      ]
     },
     {
       "id": "plus-db-xenoverse-2",
@@ -220,9 +273,12 @@
       "regularPrice": 29.99,
       "genre": "Lucha / Anime",
       "note": "Juego mensual PS Plus Essential diciembre 2026.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/0/00/Dragon_Ball_Xenoverse_2_box_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
-      "palette": ["#c2410c", "#38bdf8", "#090d16"]
+      "palette": [
+        "#c2410c",
+        "#38bdf8",
+        "#090d16"
+      ]
     },
     {
       "id": "plus-amnesia-bunker",
@@ -235,9 +291,12 @@
       "regularPrice": 24.99,
       "genre": "Terror / Sigilo",
       "note": "Juego mensual PS Plus Essential diciembre 2026 (retrocompatible en PS5).",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/6/63/Amnesia_The_Bunker_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/whats-new/",
-      "palette": ["#1c1917", "#a8a29e", "#090d16"]
+      "palette": [
+        "#1c1917",
+        "#a8a29e",
+        "#090d16"
+      ]
     },
     {
       "id": "extra-astro-bot",
@@ -252,7 +311,11 @@
       "note": "Incorporación estrella de diciembre 2026 en PS Plus Extra y Premium.",
       "cover": "https://upload.wikimedia.org/wikipedia/en/a/a9/Astro_Bot_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
-      "palette": ["#1d4ed8", "#38bdf8", "#090d16"]
+      "palette": [
+        "#1d4ed8",
+        "#38bdf8",
+        "#090d16"
+      ]
     },
     {
       "id": "extra-dynasty-warriors-origins",
@@ -265,9 +328,12 @@
       "regularPrice": 79.99,
       "genre": "Acción / Musou",
       "note": "Disponible sin coste adicional en PS Plus Extra desde diciembre 2026.",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/8/87/Dynasty_Warriors_Origins_cover_art.jpg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
-      "palette": ["#991b1b", "#f59e0b", "#090d16"]
+      "palette": [
+        "#991b1b",
+        "#f59e0b",
+        "#090d16"
+      ]
     },
     {
       "id": "extra-mass-effect-legendary",
@@ -280,9 +346,12 @@
       "regularPrice": 69.99,
       "genre": "RPG / Ciencia Ficción",
       "note": "Trilogía completa remasterizada incluida en PS Plus Extra (jugable en PS5).",
-      "cover": "https://upload.wikimedia.org/wikipedia/en/c/c8/Mass_Effect_Legendary_Edition_cover_art.jpeg",
       "url": "https://www.playstation.com/es-es/ps-plus/games/",
-      "palette": ["#1e3a8a", "#ef4444", "#090d16"]
+      "palette": [
+        "#1e3a8a",
+        "#ef4444",
+        "#090d16"
+      ]
     }
   ]
 }
