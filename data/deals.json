@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T08:27:26+00:00",
+  "lastUpdated": "2026-12-20T08:30:06+00:00",
   "items": [
     {
       "id": "star-wars-outlaws",
@@ -167,7 +167,8 @@
         "#312e81",
         "#e11d48",
         "#090d16"
-      ]
+      ],
+      "cover": "https://upload.wikimedia.org/wikipedia/commons/0/0b/The_Witcher_3_-_Standard_Edition_Unboxing_%28Official_Trailer%29_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "id": "elden-ring",
